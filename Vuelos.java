@@ -4,6 +4,7 @@ public class Vuelos {
     private String nroRuta;
     private String dia;
     private String hora;
+    private boolean realizado;
     
     // Constructor
     public Vuelos(String codigoVuelo, String identificacionAvion, String nroRuta, String dia, String hora) {
@@ -34,6 +35,10 @@ public class Vuelos {
     public String getHora() {
         return hora;
     }
+
+    public boolean isRealizado() {
+        return realizado;
+    }
     
     // Setters
     public void setCodigoVuelo(String codigoVuelo) {
@@ -55,6 +60,10 @@ public class Vuelos {
     public void setHora(String hora) {
         this.hora = hora;
     }
+
+    public void setRealizado(boolean realizado) {   
+        this.realizado = realizado;
+    }
     
     public String toString() {
         return "Vuelos{" +
@@ -63,6 +72,7 @@ public class Vuelos {
                 ", nroRuta=" + nroRuta +
                 ", dia=" + dia +
                 ", hora=" + hora +
+                ", realizado=" + realizado +
                 '}';
     }
 

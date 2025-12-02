@@ -52,14 +52,7 @@ public class Aviones {
     }
 
     public boolean equals(Aviones avion){
-        boolean igual = false;
-        if (this.identificacion.equals(avion.identificacion)) {
-            igual = true;
-            
-        }else{
-            igual = false;
-        }
-        return igual;
+        return this.identificacion.equals(avion.identificacion);
     }
 
     public void setCantidadVuelos(int cantidadVuelos) {

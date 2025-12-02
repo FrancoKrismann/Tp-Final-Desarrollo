@@ -2,11 +2,11 @@ public class Ruta {
     private String numeroRuta;
     private String ciudadOrigen;
     private String ciudadDestino;
-    private double distanciaKm;
+    private int distanciaKm;
     private boolean esInternacional;
     
     // Constructor
-    public Ruta(String numeroRuta, String ciudadOrigen, String ciudadDestino, double distanciaKm, boolean esInternacional) {
+    public Ruta(String numeroRuta, String ciudadOrigen, String ciudadDestino, int distanciaKm, boolean esInternacional) {
         this.numeroRuta = numeroRuta;
         this.ciudadOrigen = ciudadOrigen;
         this.ciudadDestino = ciudadDestino;
@@ -31,7 +31,7 @@ public class Ruta {
         return distanciaKm;
     }
     
-    public boolean isEsInternacional() {
+    public boolean esInternacional() {
         return esInternacional;
     }
     
@@ -68,7 +68,7 @@ public class Ruta {
         this.ciudadDestino = ciudadDestino;
     }
     
-    public void setDistanciaKm(double distanciaKm) {
+    public void setDistanciaKm(int distanciaKm) {
         this.distanciaKm = distanciaKm;
     }
     
